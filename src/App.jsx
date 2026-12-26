@@ -11,7 +11,7 @@ import { SiLeetcode } from "react-icons/si";
 import { IoMailOutline, IoLocationOutline, IoMenu, IoClose } from "react-icons/io5";
 
 const RESUME =
-  "https://drive.google.com/file/d/1979B_JJJxDpgTAHhHGTp_GGr2b2XMlgv/view?usp=sharing";
+  "https://drive.google.com/file/d/1mFJVoKgc6yJOm2FfV5jUKH3ubZTHzC2w/view?usp=sharing";
 const LINKEDIN = "https://www.linkedin.com/in/kuldeepvarma/";
 const GITHUB = "https://github.com/kuldeepvarma7413";
 const EMAIL = "kuldeepvarma7413@gmail.com";
@@ -52,26 +52,16 @@ const impact = [
 
 const experience = [
   {
-    role: "Software Development Engineer (SDE-1)",
+    role: "Software Development Engineer 1 (SDE-1)",
     company: "Jupiter Money",
-    period: "Apr 2026 — Present",
+    period: "Oct 2025 — Present",
     place: "Bengaluru",
     points: [
       "Designed real-time reconciliation for partner transactions — settlement mismatches down ~90%, manual intervention eliminated for ~10–12 cases/week.",
       "Led migration to event-driven architecture (AWS SQS + Kafka), reducing retry failures by ~60%.",
       "Own the core Loans servicing platform end to end: ~2K+ daily transactions, API latency improved ~35%.",
-      "Integrated Partner Onboarding for new financial partners.",
-    ],
-  },
-  {
-    role: "Associate Software Development Engineer",
-    company: "Jupiter Money",
-    period: "Oct 2025 — Mar 2026",
-    place: "Bengaluru",
-    points: [
       "Integrated third-party Collections CRM for Loans & Cards — ~61K+ card and ~14K+ loan records daily via API Gateway, Cognito and Kubernetes.",
       "Implemented Platform Fee logic during the loan cooling-off period, generating ₹2.5L+ revenue/month.",
-      "Fixed partner transaction-status mismatches, eliminating ~4–5 manual corrections/week.",
     ],
   },
   {
