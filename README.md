@@ -1,8 +1,15 @@
-# React + Vite
+# Kuldeep Varma — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of Kuldeep Varma, Backend Engineer (SDE-1) at Jupiter Money, Bengaluru.
+Live at https://kuldeepvarma.netlify.app/
 
-Currently, two official plugins are available:
+Built with React + Vite. Production impact first: digital-lending systems in
+Java, Kotlin, Spring Boot, AWS and Kafka.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Develop
+
+```bash
+npm install
+npm run dev
+npm run build
+```
